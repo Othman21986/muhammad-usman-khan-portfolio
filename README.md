@@ -1,6 +1,8 @@
-# Muhammad Usman Khan — Portfolio
+# Muhammad Usman Khan — Usman Digital Agency
 
-Professional portfolio website for Muhammad Usman Khan, full-stack developer and digital marketer.
+Professional portfolio website for Muhammad Usman Khan, founder of Usman Digital Agency, Peshawar, Pakistan — building for businesses in Pakistan and worldwide.
+
+Live portfolio: https://muhammad-usman-khan-portfolio.vercel.app
 
 Services: Web Development, E-commerce, Digital Marketing.
 
